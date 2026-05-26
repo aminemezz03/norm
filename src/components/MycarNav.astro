@@ -1,0 +1,43 @@
+---
+const pathname = Astro.url.pathname.replace(/\/$/, '') || '/'
+const isHome = pathname === '/'
+const isAbout = pathname === '/about'
+const isBlog = pathname === '/blog' || pathname.startsWith('/blog/')
+const payloadUrl = (import.meta.env.PUBLIC_PAYLOAD_URL || 'http://localhost:3001').replace(/\/$/, '')
+const adminHref = `${payloadUrl}/admin`
+---
+
+<nav class="mycar-nav" aria-label="Navigation principale">
+  <div class="mycar-nav-left">
+    <a href="/" class="logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"
+          ></path>
+        </svg>
+      </div>
+      <span class="logo-text">My<span>Car</span></span>
+    </a>
+    <div class="mycar-nav-pages">
+      {isHome ? <span class="is-current">Accueil</span> : <a href="/">Accueil</a>}
+      {isAbout ? <span class="is-current">À propos</span> : <a href="/about">À propos</a>}
+      {isBlog ? <span class="is-current">Blog</span> : <a href="/blog">Blog</a>}
+      <a href={adminHref} target="_blank" rel="noopener noreferrer">Admin</a>
+    </div>
+  </div>
+
+  <div class="mycar-nav-center">
+    <button type="button" class="lang-btn active" data-lang-select="fr">Français</button>
+    <button type="button" class="lang-btn" data-lang-select="dar">درجة</button>
+    <button type="button" class="lang-btn" data-lang-select="ar">عربي</button>
+  </div>
+
+  <div class="mycar-nav-cta">
+    <a href={isHome ? '#booking' : '/#booking'} class="nav-cta">
+      <span data-lang="fr">Démo gratuite →</span>
+      <span data-lang="dar">ديمو مجاني ←</span>
+      <span data-lang="ar">عرض مجاني ←</span>
+    </a>
+  </div>
+</nav>

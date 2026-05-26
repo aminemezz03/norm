@@ -1,0 +1,555 @@
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="pill-badge">
+    <span class="pulse-ring"></span>
+    <span data-lang="fr">Lancé au Maroc · 2026</span>
+    <span data-lang="dar">كاين فالمغرب · 2026</span>
+    <span data-lang="ar">متوفر في المغرب · 2026</span>
+  </div>
+
+  <h1 class="hero-title" data-lang="fr">
+    <span class="break">Arrêtez de</span>
+    <span class="break stroke">courir</span>
+    <span class="break blue">après vos cars.</span>
+  </h1>
+  <h1 class="hero-title ar" data-lang="dar">
+    سافي<br><span class="stroke">تجري</span><br><span class="blue">وراء الكرا.</span>
+  </h1>
+  <h1 class="hero-title ar" data-lang="ar">
+    توقّف عن<br><span class="stroke">المطاردة</span><br><span class="blue">وابدأ الربح.</span>
+  </h1>
+
+  <p class="hero-sub" data-lang="fr">MyCar gère tout à votre place — vérification clients, GPS, contrats, paiements. Votre agence tourne <strong>24h/24 sans que vous leviez le petit doigt.</strong></p>
+  <p class="hero-sub ar" data-lang="dar">MyCar كيدير كلشي بدلك — تحقق الكليان، GPS، الكونترا، الخلاص. الوكالة ديالك خادمة <strong>24/24 بلا ما تحرك ساكن.</strong></p>
+  <p class="hero-sub ar" data-lang="ar">MyCar يدير كل شيء بدلاً عنك — التحقق من العملاء والـ GPS والعقود والمدفوعات. وكالتك تعمل <strong>24 ساعة دون أن تُحرّك ساكناً.</strong></p>
+
+  <div class="cta-cluster">
+    <a href="#booking" class="btn-primary">
+      <span data-lang="fr">Réserver ma démo gratuite →</span>
+      <span data-lang="dar">جرّب بالمجان ←</span>
+      <span data-lang="ar">احجز عرضاً مجانياً ←</span>
+    </a>
+    <a href="#features" class="btn-secondary">
+      <span data-lang="fr">Voir comment ça marche</span>
+      <span data-lang="dar">شوف كيفاش خدام</span>
+      <span data-lang="ar">كيف يعمل النظام؟</span>
+    </a>
+  </div>
+
+  <!-- DASHBOARD MOCKUP -->
+  <div class="hero-visual">
+    <div class="mockup-shell">
+      <div class="mockup-bar">
+        <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+        <div class="url-bar">app.mycar.ma/dashboard</div>
+      </div>
+      <div class="mockup-body">
+        <div class="dash-card">
+          <div class="dash-label" data-lang="fr">Revenus du mois</div>
+          <div class="dash-label" data-lang="dar">ربح الشهر</div>
+          <div class="dash-label" data-lang="ar">إيرادات الشهر</div>
+          <div class="dash-val" id="rev-counter">0</div>
+          <div class="dash-sub" data-lang="fr">+28% vs mois dernier</div>
+          <div class="dash-sub ar" data-lang="dar" style="font-family:var(--ar)">+28% مقارنة بالشهر الماضي</div>
+          <div class="dash-sub ar" data-lang="ar" style="font-family:var(--ar)">+28% مقارنة بالشهر الماضي</div>
+          <div class="dash-spark">
+            <div class="spark-bar"><div class="spark-fill" id="sf1" style="width:0%"></div></div>
+            <div class="spark-bar"><div class="spark-fill" id="sf2" style="width:0%"></div></div>
+            <div class="spark-bar"><div class="spark-fill" id="sf3" style="width:0%"></div></div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-label" data-lang="fr">Véhicules actifs</div>
+          <div class="dash-label" data-lang="dar">طوموبيلات مشغولة</div>
+          <div class="dash-label" data-lang="ar">مركبات نشطة</div>
+          <div class="dash-val">12<span style="font-size:16px;color:var(--dim)">/14</span></div>
+          <div class="dash-sub" data-lang="fr">86% de taux d'occupation</div>
+          <div class="dash-sub ar" data-lang="dar" style="font-family:var(--ar)">معدل الإشغال 86%</div>
+          <div class="dash-sub ar" data-lang="ar" style="font-family:var(--ar)">معدل الإشغال 86%</div>
+          <div class="dash-spark">
+            <div style="margin-top:16px;height:6px;border-radius:3px;background:rgba(59,130,246,0.15);overflow:hidden;">
+              <div id="occ-bar" style="height:100%;width:0%;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:3px;transition:width 1.5s cubic-bezier(0.4,0,0.2,1)"></div>
+            </div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-label" data-lang="fr">Alertes actives</div>
+          <div class="dash-label" data-lang="dar">تنبيهات نشطة</div>
+          <div class="dash-label" data-lang="ar">تنبيهات نشطة</div>
+          <div class="dash-val" style="color:#4ADE80">0</div>
+          <div class="dash-sub" data-lang="fr">Aucun incident · Tout va bien</div>
+          <div class="dash-sub ar" data-lang="dar" style="font-family:var(--ar)">لا حوادث · كلشي مزيان</div>
+          <div class="dash-sub ar" data-lang="ar" style="font-family:var(--ar)">لا حوادث · كل شيء على ما يرام</div>
+          <div style="margin-top:18px;display:flex;align-items:center;gap:8px;">
+            <div class="live-dot"></div>
+            <span style="font-size:11px;color:var(--dim)" data-lang="fr">Surveillance en direct</span>
+            <span style="font-size:11px;color:var(--dim);font-family:var(--ar)" data-lang="dar">مراقبة حية</span>
+            <span style="font-size:11px;color:var(--dim);font-family:var(--ar)" data-lang="ar">مراقبة مباشرة</span>
+          </div>
+        </div>
+        <div class="dash-map">
+          <div class="dash-label" data-lang="fr">Flotte en temps réel</div>
+          <div class="dash-label" data-lang="dar">الفلوط ف الوقت الحقيقي</div>
+          <div class="dash-label" data-lang="ar">الأسطول في الوقت الفعلي</div>
+          <div class="map-placeholder">
+            <div class="map-grid"></div>
+            <div class="map-pin" style="top:30%;left:40%"></div>
+            <div class="map-pin" style="top:55%;left:65%"></div>
+            <div class="map-pin" style="top:20%;left:70%"></div>
+            <div class="map-pin" style="top:65%;left:25%"></div>
+            <div class="map-pin" style="top:45%;left:50%"></div>
+          </div>
+          <div class="live-row">
+            <div class="live-dot"></div>
+            <span data-lang="fr">12 véhicules localisés · Mise à jour il y a 3s</span>
+            <span data-lang="dar" style="font-family:var(--ar)">12 طوموبيل متتبعة · آخر تحديث منذ 3 ثواني</span>
+            <span data-lang="ar" style="font-family:var(--ar)">12 مركبة محددة الموقع · تحديث منذ 3 ثوان</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TRUST BAR ══ -->
+<div class="trust-bar">
+  <span class="trust-label" data-lang="fr">Déjà utilisé à</span>
+  <span class="trust-label ar" data-lang="dar" style="font-family:var(--ar)">مستعمل فـ</span>
+  <span class="trust-label ar" data-lang="ar" style="font-family:var(--ar)">مستخدم في</span>
+  <div class="cities-row">
+    <span class="city">Casablanca</span>
+    <span class="city">Marrakech</span>
+    <span class="city">Agadir</span>
+    <span class="city">Tanger</span>
+    <span class="city">Fès</span>
+    <span class="city">Rabat</span>
+    <span class="city">Oujda</span>
+  </div>
+</div>
+
+<!-- ══ PROBLEM ══ -->
+<div class="section">
+  <div class="two-up">
+    <div>
+      <span class="eyebrow" data-lang="fr">LE VRAI PROBLÈME</span>
+      <span class="eyebrow ar" data-lang="dar">المشكلة الحقيقية</span>
+      <span class="eyebrow ar" data-lang="ar">المشكلة الحقيقية</span>
+
+      <h2 class="h2" data-lang="fr">Vous êtes le patron. Alors pourquoi vivez-vous comme un employé ?</h2>
+      <h2 class="h2 ar" data-lang="dar">أنت الباتران. علاش كتعيش بحال الموظف؟</h2>
+      <h2 class="h2 ar" data-lang="ar">أنت صاحب العمل. فلماذا تعيش كموظف؟</h2>
+
+      <p class="body-txt" data-lang="fr">Les propriétaires d'agences au Maroc perdent des heures chaque jour sur des tâches que MyCar peut faire en secondes.</p>
+      <p class="body-txt ar" data-lang="dar">أصحاب الوكالات فالمغرب كيضيعو ساعات كل يوم فخدمات كيقدر MyCar يديرها ف ثواني.</p>
+      <p class="body-txt ar" data-lang="ar">أصحاب وكالات التأجير في المغرب يهدرون ساعات يومياً في مهام يؤديها MyCar في ثوانٍ.</p>
+
+      <div class="prob-list">
+        <div class="prob-item">
+          <div class="prob-ico">📋</div>
+          <div class="prob-txt">
+            <h4 data-lang="fr">Paperasse sans fin</h4>
+            <h4 class="ar" data-lang="dar">وراق ما تنتهيش</h4>
+            <h4 class="ar" data-lang="ar">أوراق لا تنتهي</h4>
+            <p data-lang="fr">Contrats remplis à la main, perdus, illisibles — chaque location = 30 minutes perdues.</p>
+            <p class="ar" data-lang="dar">كونترا مكتوبة بيدك، ضايعة، مقروءاش — كل كرا = 30 دقيقة ضايعة.</p>
+            <p class="ar" data-lang="ar">عقود مكتوبة يدوياً، مفقودة، غير مقروءة — كل إيجار = 30 دقيقة ضائعة.</p>
+          </div>
+        </div>
+        <div class="prob-item">
+          <div class="prob-ico">🎭</div>
+          <div class="prob-txt">
+            <h4 data-lang="fr">Fraude & fausses identités</h4>
+            <h4 class="ar" data-lang="dar">نصابين وبطائق مزورة</h4>
+            <h4 class="ar" data-lang="ar">احتيال وهويات مزورة</h4>
+            <p data-lang="fr">Les CIN volées et les "Frankenstein IDs" coûtent des voitures entières aux agences marocaines.</p>
+            <p class="ar" data-lang="dar">البطائق المسروقة كتكلف الوكالات المغربية طوموبيلات كاملة.</p>
+            <p class="ar" data-lang="ar">البطاقات المسروقة تُكلّف وكالات التأجير المغربية سيارات كاملة.</p>
+          </div>
+        </div>
+        <div class="prob-item">
+          <div class="prob-ico">📵</div>
+          <div class="prob-txt">
+            <h4 data-lang="fr">Appels à minuit</h4>
+            <h4 class="ar" data-lang="dar">تيليفونات ف نص الليل</h4>
+            <h4 class="ar" data-lang="ar">اتصالات في منتصف الليل</h4>
+            <p data-lang="fr">Un client bloqué, une voiture qui ne rentre pas, un litige de dommages — vous êtes toujours de corvée.</p>
+            <p class="ar" data-lang="dar">كليان محتاج، طوموبيل ما رجعتش، خلاف على ضرر — ديما أنت المشكل.</p>
+            <p class="ar" data-lang="ar">عميل محتاج، سيارة لم تعد، نزاع على أضرار — أنت دائماً المسؤول.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sol-visual">
+      <div class="sol-header">
+        <span style="font-size:16px">⚡</span>
+        <span data-lang="fr">MyCar résout tout ça</span>
+        <span data-lang="dar" style="font-family:var(--ar)">MyCar كيحل هذا كلو</span>
+        <span data-lang="ar" style="font-family:var(--ar)">MyCar يحل كل هذا</span>
+        <div class="sol-status">
+          <div class="live-dot"></div>
+          <span data-lang="fr">Actif</span>
+          <span data-lang="dar">شغال</span>
+          <span data-lang="ar">نشط</span>
+        </div>
+      </div>
+      <div class="sol-items">
+        <div class="sol-item">
+          <div class="sol-icon">✍️</div>
+          <div class="sol-info">
+            <div class="sol-title" data-lang="fr">Contrat signé en ligne en 2 min</div>
+            <div class="sol-title ar" data-lang="dar">الكونترا تتسنا أونلاين ف2 دقائق</div>
+            <div class="sol-title ar" data-lang="ar">العقد يُوقَّع أون لاين في دقيقتين</div>
+            <div class="sol-desc" data-lang="fr">Avant même l'arrivée du client</div>
+            <div class="sol-desc ar" data-lang="dar">قبل ما يجي الكليان</div>
+            <div class="sol-desc ar" data-lang="ar">قبل وصول العميل</div>
+          </div>
+          <span class="sol-badge badge-green">Automatique</span>
+        </div>
+        <div class="sol-item">
+          <div class="sol-icon">🛡️</div>
+          <div class="sol-info">
+            <div class="sol-title" data-lang="fr">Scan IA biométrique — 10 secondes</div>
+            <div class="sol-title ar" data-lang="dar">سكان IA بيومتري — 10 ثواني</div>
+            <div class="sol-title ar" data-lang="ar">فحص ذكاء اصطناعي بيومتري — 10 ثوانٍ</div>
+            <div class="sol-desc" data-lang="fr">Fausse identité = bloqué avant la clé</div>
+            <div class="sol-desc ar" data-lang="dar">هوية مزورة = ممنوع قبل المفتاح</div>
+            <div class="sol-desc ar" data-lang="ar">هوية مزورة = محظور قبل المفتاح</div>
+          </div>
+          <span class="sol-badge badge-blue">IA</span>
+        </div>
+        <div class="sol-item">
+          <div class="sol-icon">📍</div>
+          <div class="sol-info">
+            <div class="sol-title" data-lang="fr">GPS temps réel + alerte retour</div>
+            <div class="sol-title ar" data-lang="dar">GPS مباشر + تنبيه رجوع</div>
+            <div class="sol-title ar" data-lang="ar">GPS فوري + تنبيه العودة</div>
+            <div class="sol-desc" data-lang="fr">Notification si retard — zéro appel</div>
+            <div class="sol-desc ar" data-lang="dar">إشعار عند التأخير — بلا تيليفون</div>
+            <div class="sol-desc ar" data-lang="ar">إشعار عند التأخر — بلا اتصال</div>
+          </div>
+          <span class="sol-badge badge-cyan">Live</span>
+        </div>
+        <div class="sol-item">
+          <div class="sol-icon">💸</div>
+          <div class="sol-info">
+            <div class="sol-title" data-lang="fr">Paiement encaissé automatiquement</div>
+            <div class="sol-title ar" data-lang="dar">الخلاص يدخل وحدو</div>
+            <div class="sol-title ar" data-lang="ar">الدفع يُجمَع تلقائياً</div>
+            <div class="sol-desc" data-lang="fr">Plus jamais de relance client</div>
+            <div class="sol-desc ar" data-lang="dar">ما تبقاش تتصل فالكليان</div>
+            <div class="sol-desc ar" data-lang="ar">لا مزيد من مطاردة العملاء</div>
+          </div>
+          <span class="sol-badge badge-green">Auto</span>
+        </div>
+        <div class="sol-item">
+          <div class="sol-icon">📸</div>
+          <div class="sol-info">
+            <div class="sol-title" data-lang="fr">Photos horodatées avant/après</div>
+            <div class="sol-title ar" data-lang="dar">صور مؤرخة قبل وبعد الكرا</div>
+            <div class="sol-title ar" data-lang="ar">صور موثّقة قبل وبعد الإيجار</div>
+            <div class="sol-desc" data-lang="fr">Preuve légale — dispute impossible</div>
+            <div class="sol-desc ar" data-lang="dar">دليل قانوني — ما كاين ميدية</div>
+            <div class="sol-desc ar" data-lang="ar">دليل قانوني — لا جدال ممكن</div>
+          </div>
+          <span class="sol-badge badge-blue">Prouvé</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FEATURES ══ -->
+<div class="features-section" id="features">
+  <div class="feat-intro">
+    <div>
+      <span class="eyebrow" data-lang="fr">LES 6 OUTILS</span>
+      <span class="eyebrow ar" data-lang="dar">6 أدوات</span>
+      <span class="eyebrow ar" data-lang="ar">الأدوات الستة</span>
+      <h2 class="h2" data-lang="fr">Chaque fonction résout un problème réel.</h2>
+      <h2 class="h2 ar" data-lang="dar">كل خاصية كتحل مشكلة حقيقية.</h2>
+      <h2 class="h2 ar" data-lang="ar">كل ميزة تحل مشكلة حقيقية.</h2>
+    </div>
+    <div>
+      <p class="body-txt" data-lang="fr">Pas de fonctionnalités inutiles. Chaque outil dans MyCar a été conçu pour éliminer une friction spécifique que vivent les propriétaires marocains.</p>
+      <p class="body-txt ar" data-lang="dar">ما كاين ما هو زايد. كل أداة فـ MyCar مبنية باش تحذف مشكلة محددة كيعيشها أصحاب الوكالات فالمغرب.</p>
+      <p class="body-txt ar" data-lang="ar">لا ميزات زائدة. كل أداة في MyCar صُمِّمت لإزالة احتكاك محدد يعانيه أصحاب الوكالات المغاربة.</p>
+    </div>
+  </div>
+
+  <div class="feat-grid">
+    <div class="feat-card" data-n="01">
+      <div class="feat-ico">📱</div>
+      <div class="feat-name" data-lang="fr">Check-in 100% mobile</div>
+      <div class="feat-name ar" data-lang="dar">ريسيبسيون من التيليفون</div>
+      <div class="feat-name ar" data-lang="ar">تسجيل الدخول بالهاتف</div>
+      <p class="feat-body" data-lang="fr">Le client signe le contrat, valide son identité, et déverrouille la voiture depuis son téléphone. Zéro file d'attente, zéro comptoir, zéro vous.</p>
+      <p class="feat-body ar" data-lang="dar">الكليان كيسيني الكونترا، كيوريفييه هويته، وكيفتح الطوموبيل من التيليفون. بلا طابور، بلا كونطوار، بلا أنت.</p>
+      <p class="feat-body ar" data-lang="ar">العميل يوقّع ويتحقق ويفتح السيارة من هاتفه. بلا طوابير، بلا موظف، بلا تدخل منك.</p>
+      <span class="feat-pill" data-lang="fr">Zéro papier</span>
+      <span class="feat-pill ar" data-lang="dar">بلا وراق</span>
+      <span class="feat-pill ar" data-lang="ar">بلا أوراق</span>
+    </div>
+
+    <div class="feat-card" data-n="02">
+      <div class="feat-ico">🛡️</div>
+      <div class="feat-name" data-lang="fr">Vérif. anti-fraude IA</div>
+      <div class="feat-name ar" data-lang="dar">كشف النصب بالـ AI</div>
+      <div class="feat-name ar" data-lang="ar">الكشف عن الاحتيال بالذكاء الاصطناعي</div>
+      <p class="feat-body" data-lang="fr">Scan biométrique en 10 secondes. CIN volée ou falsifiée — bloquée immédiatement. Plus jamais de voiture partie avec une fausse identité.</p>
+      <p class="feat-body ar" data-lang="dar">سكان بيومتري ف10 ثواني. بطاقة مسروقة أو مزورة — ممنوعة فوراً. ما تبقاش طوموبيل تمشي مع هوية مزورة.</p>
+      <p class="feat-body ar" data-lang="ar">فحص بيومتري في 10 ثوانٍ. بطاقة مسروقة أو مزورة — محظورة فوراً. لا سيارة تذهب بهوية مزيفة مرة أخرى.</p>
+      <span class="feat-pill" data-lang="fr">Zéro fraude</span>
+      <span class="feat-pill ar" data-lang="dar">بلا نصب</span>
+      <span class="feat-pill ar" data-lang="ar">بلا احتيال</span>
+    </div>
+
+    <div class="feat-card" data-n="03">
+      <div class="feat-ico">🗺️</div>
+      <div class="feat-name" data-lang="fr">GPS + alertes instantanées</div>
+      <div class="feat-name ar" data-lang="dar">GPS وتنبيهات لحظية</div>
+      <div class="feat-name ar" data-lang="ar">GPS + تنبيهات فورية</div>
+      <p class="feat-body" data-lang="fr">Chaque voiture sur votre téléphone en temps réel. Alerte si retour tardif, sortie de zone, ou arrêt moteur suspect — même à 3h du matin.</p>
+      <p class="feat-body ar" data-lang="dar">كل طوموبيل فتيليفونك ف الوقت الحقيقي. تنبيه إلا تأخر الرجوع أو خرج من الزون — حتى ف 3 دالليل.</p>
+      <p class="feat-body ar" data-lang="ar">كل سيارة في هاتفك لحظة بلحظة. تنبيه عند التأخر أو الخروج من المنطقة — حتى في الثالثة صباحاً.</p>
+      <span class="feat-pill" data-lang="fr">Tranquillité 24/7</span>
+      <span class="feat-pill ar" data-lang="dar">راحة البال 24/7</span>
+      <span class="feat-pill ar" data-lang="ar">راحة بال 24/7</span>
+    </div>
+
+    <div class="feat-card" data-n="04">
+      <div class="feat-ico">📸</div>
+      <div class="feat-name" data-lang="fr">Inspection IA des dommages</div>
+      <div class="feat-name ar" data-lang="dar">فحص الضرر بالـ AI</div>
+      <div class="feat-name ar" data-lang="ar">فحص الأضرار بالذكاء الاصطناعي</div>
+      <p class="feat-body" data-lang="fr">Photos horodatées avant et après. L'IA compare et détecte chaque nouveau dommage. Preuve légale incontestable — la dispute devient impossible.</p>
+      <p class="feat-body ar" data-lang="dar">صور مؤرخة قبل وبعد. الـ AI كيقارن وكيشوف كل ضرر جديد. دليل قانوني — المجادلة مستحيلة.</p>
+      <p class="feat-body ar" data-lang="ar">صور موثّقة قبل وبعد. يقارن الذكاء الاصطناعي ويكشف كل ضرر جديد. دليل قانوني — الجدال مستحيل.</p>
+      <span class="feat-pill" data-lang="fr">Preuve irréfutable</span>
+      <span class="feat-pill ar" data-lang="dar">دليل لا يُرد</span>
+      <span class="feat-pill ar" data-lang="ar">دليل لا يُنكر</span>
+    </div>
+
+    <div class="feat-card" data-n="05">
+      <div class="feat-ico">📈</div>
+      <div class="feat-name" data-lang="fr">Tarification dynamique</div>
+      <div class="feat-name ar" data-lang="dar">البريا الذكية</div>
+      <div class="feat-name ar" data-lang="ar">التسعير الذكي</div>
+      <p class="feat-body" data-lang="fr">Prix ajustés en temps réel selon la demande, les événements locaux et la concurrence. Vos voitures captent toujours le tarif maximum du marché.</p>
+      <p class="feat-body ar" data-lang="dar">البريا كيتحسب ف الوقت الحقيقي حسب الطلب والمناسبات والمنافسين. الطوموبيلات ديالك ديما بأغلى ثمن ممكن.</p>
+      <p class="feat-body ar" data-lang="ar">الأسعار تتعدّل فورياً بحسب الطلب والمناسبات والمنافسين. سياراتك دائماً بأعلى سعر سوقي ممكن.</p>
+      <span class="feat-pill" data-lang="fr">+30% de revenus</span>
+      <span class="feat-pill ar" data-lang="dar">+30% ربح</span>
+      <span class="feat-pill ar" data-lang="ar">+30% إيرادات</span>
+    </div>
+
+    <div class="feat-card" data-n="06">
+      <div class="feat-ico">📊</div>
+      <div class="feat-name" data-lang="fr">Dashboard propriétaire</div>
+      <div class="feat-name ar" data-lang="dar">لوحة التحكم</div>
+      <div class="feat-name ar" data-lang="ar">لوحة تحكم المالك</div>
+      <p class="feat-body" data-lang="fr">Revenus, flotte, contrats, alertes — tout en un seul écran sur votre téléphone. Gérez votre agence depuis la plage, le café, ou l'étranger.</p>
+      <p class="feat-body ar" data-lang="dar">الفلوس، الفلوط، الكونترا، التنبيهات — كلشي فشاشة واحدة فتيليفونك. دير الوكالة من الشاطئ أو الخارج.</p>
+      <p class="feat-body ar" data-lang="ar">الإيرادات والأسطول والعقود والتنبيهات — كل شيء في شاشة واحدة. أدر وكالتك من الشاطئ أو الخارج.</p>
+      <span class="feat-pill" data-lang="fr">Total contrôle</span>
+      <span class="feat-pill ar" data-lang="dar">تحكم كامل</span>
+      <span class="feat-pill ar" data-lang="ar">تحكم كامل</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══ STATS ══ -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-cell">
+      <div class="stat-n" data-count="30" data-prefix="+" data-suffix="%">0</div>
+      <div class="stat-l" data-lang="fr">revenus supplémentaires<br>par véhicule</div>
+      <div class="stat-l ar" data-lang="dar">ربح زيد على<br>كل طوموبيل</div>
+      <div class="stat-l ar" data-lang="ar">إيرادات إضافية<br>لكل مركبة</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-n">÷2</div>
+      <div class="stat-l" data-lang="fr">votre temps de<br>travail quotidien</div>
+      <div class="stat-l ar" data-lang="dar">وقت الخدمة<br>اليومي</div>
+      <div class="stat-l ar" data-lang="ar">وقت عملك<br>اليومي</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-n" data-count="10" data-suffix="s">0</div>
+      <div class="stat-l" data-lang="fr">pour vérifier<br>une identité</div>
+      <div class="stat-l ar" data-lang="dar">للتحقق من<br>الهوية</div>
+      <div class="stat-l ar" data-lang="ar">للتحقق من<br>الهوية</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-n" data-count="100" data-suffix="%">0</div>
+      <div class="stat-l" data-lang="fr">des fraudes<br>détectées & bloquées</div>
+      <div class="stat-l ar" data-lang="dar">من محاولات<br>النصب مكتشفة</div>
+      <div class="stat-l ar" data-lang="ar">من محاولات<br>الاحتيال مكتشفة</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ TESTIMONIALS ══ -->
+<div class="testi-section">
+  <div class="testi-header">
+    <div>
+      <span class="eyebrow" data-lang="fr">CE QU'ILS VIVENT</span>
+      <span class="eyebrow ar" data-lang="dar">شنو قالو</span>
+      <span class="eyebrow ar" data-lang="ar">تجارب عملائنا</span>
+      <h2 class="h2" data-lang="fr">Ils ont fait confiance. Voici leur vérité.</h2>
+      <h2 class="h2 ar" data-lang="dar">ثقو فينا. هاهي الحقيقة ديالهم.</h2>
+      <h2 class="h2 ar" data-lang="ar">وثقوا بنا. هذه حقيقتهم.</h2>
+    </div>
+    <p class="testi-note" data-lang="fr">Vrais propriétaires, vrais résultats.</p>
+    <p class="testi-note ar" data-lang="dar">أصحاب وكالات حقيقيين، نتائج حقيقية.</p>
+    <p class="testi-note ar" data-lang="ar">أصحاب وكالات حقيقيون، نتائج حقيقية.</p>
+  </div>
+
+  <div class="testi-grid">
+    <div class="t-card">
+      <div class="t-stars">★★★★★</div>
+      <div class="t-mark">"</div>
+      <p class="t-quote" data-lang="fr">Avant MyCar je passais 3h par jour sur WhatsApp. Maintenant c'est 15 minutes. Je reçois juste les notifications de paiement. C'est ça la vraie liberté.</p>
+      <p class="t-quote ar" data-lang="dar">قبل MyCar كنت كنقضي 3 ساعات فالنهار على واتساب. دابا 15 دقائق. كنستقبل غير الإشعارات ديال الخلاص. هادي هي الحرية الحقيقية.</p>
+      <p class="t-quote ar" data-lang="ar">قبل MyCar كنت أقضي 3 ساعات يومياً على واتساب. الآن 15 دقيقة. أتلقى فقط إشعارات الدفع. هذه هي الحرية الحقيقية.</p>
+      <div class="t-author">
+        <div class="t-av">KA</div>
+        <div>
+          <div class="t-name" data-lang="fr">Karim A.</div>
+          <div class="t-name ar" data-lang="dar">كريم أ.</div>
+          <div class="t-name ar" data-lang="ar">كريم أ.</div>
+          <div class="t-loc" data-lang="fr">8 véhicules · Casablanca</div>
+          <div class="t-loc ar" data-lang="dar">8 طوموبيلات · الدار البيضاء</div>
+          <div class="t-loc ar" data-lang="ar">8 مركبات · الدار البيضاء</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-card">
+      <div class="t-stars">★★★★★</div>
+      <div class="t-mark">"</div>
+      <p class="t-quote" data-lang="fr">En 6 mois, l'IA a bloqué 3 tentatives de fraude. L'une d'elles était une voiture à 280,000 DH. MyCar s'est remboursé en une seule fois.</p>
+      <p class="t-quote ar" data-lang="dar">ف6 شهور، الـ AI سد 3 محاولات نصب. واحدة منهم كانت طوموبيل ب280,000 درهم. MyCar تخلص وحدو مرة واحدة.</p>
+      <p class="t-quote ar" data-lang="ar">في 6 أشهر، أوقف الذكاء الاصطناعي 3 محاولات احتيال. إحداها كانت سيارة بـ280,000 درهم. MyCar دفع ثمنه دفعة واحدة.</p>
+      <div class="t-author">
+        <div class="t-av">SB</div>
+        <div>
+          <div class="t-name" data-lang="fr">Salma B.</div>
+          <div class="t-name ar" data-lang="dar">سلمى ب.</div>
+          <div class="t-name ar" data-lang="ar">سلمى ب.</div>
+          <div class="t-loc" data-lang="fr">15 véhicules · Marrakech</div>
+          <div class="t-loc ar" data-lang="dar">15 طوموبيل · مراكش</div>
+          <div class="t-loc ar" data-lang="ar">15 مركبة · مراكش</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-card">
+      <div class="t-stars">★★★★★</div>
+      <div class="t-mark">"</div>
+      <p class="t-quote" data-lang="fr">Le pricing dynamique seul m'a donné +28% le premier mois. J'ai passé 30 minutes en démo, j'ai signé le jour même. Aucun regret.</p>
+      <p class="t-quote ar" data-lang="dar">البريا الأوتوماتيك وحدها جابت ليا +28% فالشهر الأول. دوزت 30 دقيقة فالديمو، ووقعت نفس اليوم. ما ندمتش ولا مرة.</p>
+      <p class="t-quote ar" data-lang="ar">التسعير التلقائي وحده أعطاني +28% في الشهر الأول. قضيت 30 دقيقة في العرض ووقّعت في نفس اليوم. لا ندم أبداً.</p>
+      <div class="t-author">
+        <div class="t-av">YM</div>
+        <div>
+          <div class="t-name" data-lang="fr">Youssef M.</div>
+          <div class="t-name ar" data-lang="dar">يوسف م.</div>
+          <div class="t-name ar" data-lang="ar">يوسف م.</div>
+          <div class="t-loc" data-lang="fr">22 véhicules · Agadir</div>
+          <div class="t-loc ar" data-lang="dar">22 طوموبيل · أكادير</div>
+          <div class="t-loc ar" data-lang="ar">22 مركبة · أكادير</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ BOOKING ══ -->
+<div class="booking-section" id="booking">
+  <div class="booking-wrap">
+    <div class="booking-head">
+      <span class="eyebrow" style="display:block;text-align:center;margin-bottom:16px" data-lang="fr">RÉSERVEZ MAINTENANT</span>
+      <span class="eyebrow ar" style="display:block;text-align:center;margin-bottom:16px" data-lang="dar">احجز دابا</span>
+      <span class="eyebrow ar" style="display:block;text-align:center;margin-bottom:16px" data-lang="ar">احجز الآن</span>
+
+      <h2 class="h2" data-lang="fr">30 minutes.<br><span style="color:var(--blue-sky)">On vous montre tout.</span></h2>
+      <h2 class="h2 ar" data-lang="dar">30 دقيقة.<br><span style="color:var(--blue-sky)">كنوريك كلشي.</span></h2>
+      <h2 class="h2 ar" data-lang="ar">30 دقيقة.<br><span style="color:var(--blue-sky)">نريك كل شيء.</span></h2>
+
+      <p data-lang="fr">Si la démo ne vous convainc pas, on disparaît. C'est notre promesse, sans condition.</p>
+      <p class="ar" data-lang="dar" style="font-family:var(--ar)">إلا ما قنعكش الديمو، كنتركك بحالك. هذا وعدنا بلا شروط.</p>
+      <p class="ar" data-lang="ar" style="font-family:var(--ar)">إن لم يقنعك العرض، نتركك وشأنك. هذا وعدنا بلا قيود.</p>
+    </div>
+
+    <div class="booking-box">
+      <div class="success-panel" id="success">
+        <div class="success-ring">✓</div>
+        <h3 data-lang="fr">C'est envoyé !</h3>
+        <h3 class="ar" data-lang="dar" style="font-family:var(--ar)">تم الإرسال!</h3>
+        <h3 class="ar" data-lang="ar" style="font-family:var(--ar)">تم الإرسال!</h3>
+        <p data-lang="fr">Notre équipe vous contacte dans les 24h sur WhatsApp pour fixer la démo.</p>
+        <p class="ar" data-lang="dar" style="font-family:var(--ar);direction:rtl">الفريق ديالنا غيتصل بيك ف24 ساعة على واتساب باش نحددو موعد الديمو.</p>
+        <p class="ar" data-lang="ar" style="font-family:var(--ar);direction:rtl">سيتواصل فريقنا معك خلال 24 ساعة على واتساب لتحديد موعد العرض.</p>
+      </div>
+
+      <div class="booking-inner" id="form-wrap">
+        <form>
+          <div class="form-row">
+            <div class="fg">
+              <label data-lang="fr">Prénom & Nom</label>
+              <label class="ar" data-lang="dar" style="font-family:var(--ar)">الاسم الكامل</label>
+              <label class="ar" data-lang="ar" style="font-family:var(--ar)">الاسم الكامل</label>
+              <input type="text" placeholder="Mohammed Alami" required>
+            </div>
+            <div class="fg">
+              <label data-lang="fr">WhatsApp</label>
+              <label class="ar" data-lang="dar" style="font-family:var(--ar)">واتساب</label>
+              <label class="ar" data-lang="ar" style="font-family:var(--ar)">واتساب</label>
+              <input type="tel" placeholder="+212 6 XX XX XX XX" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="fg">
+              <label data-lang="fr">Ville</label>
+              <label class="ar" data-lang="dar" style="font-family:var(--ar)">المدينة</label>
+              <label class="ar" data-lang="ar" style="font-family:var(--ar)">المدينة</label>
+              <select required>
+                <option value="" disabled selected></option>
+                <option>Casablanca</option><option>Marrakech</option>
+                <option>Rabat</option><option>Fès</option>
+                <option>Tanger</option><option>Agadir</option>
+                <option>Autre / أخرى</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label data-lang="fr">Nombre de véhicules</label>
+              <label class="ar" data-lang="dar" style="font-family:var(--ar)">عدد السيارات</label>
+              <label class="ar" data-lang="ar" style="font-family:var(--ar)">عدد المركبات</label>
+              <select required>
+                <option value="" disabled selected></option>
+                <option>1 – 5</option><option>6 – 20</option>
+                <option>21 – 50</option><option>+50</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg">
+            <label data-lang="fr">Votre plus grand défi (optionnel)</label>
+            <label class="ar" data-lang="dar" style="font-family:var(--ar)">أكبر مشكلة كاجهك</label>
+            <label class="ar" data-lang="ar" style="font-family:var(--ar)">أكبر تحدياتك</label>
+            <textarea rows="3" placeholder="Ex: Je perds des heures sur les contrats..."></textarea>
+          </div>
+          <button type="submit" class="submit-btn">
+            <span data-lang="fr">Réserver ma démo gratuite · 30 min →</span>
+            <span data-lang="dar">حجز ديمو مجاني · 30 دقيقة ←</span>
+            <span data-lang="ar">احجز عرضي المجاني · 30 دقيقة ←</span>
+          </button>
+        </form>
+        <div class="trust-pills">
+          <span class="t-pill">🔒 <span data-lang="fr">Données privées</span><span class="ar" data-lang="dar" style="font-family:var(--ar)">معلوماتك آمنة</span><span class="ar" data-lang="ar" style="font-family:var(--ar)">بياناتك خاصة</span></span>
+          <span class="t-pill">✓ <span data-lang="fr">Zéro engagement</span><span class="ar" data-lang="dar" style="font-family:var(--ar)">بلا التزام</span><span class="ar" data-lang="ar" style="font-family:var(--ar)">بدون التزام</span></span>
+          <span class="t-pill">⚡ <span data-lang="fr">Réponse sous 24h</span><span class="ar" data-lang="dar" style="font-family:var(--ar)">رد ف24 ساعة</span><span class="ar" data-lang="ar" style="font-family:var(--ar)">رد خلال 24 ساعة</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

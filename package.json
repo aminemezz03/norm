@@ -2,16 +2,35 @@
   "name": "mycar-web",
   "type": "module",
   "version": "0.0.1",
+  "private": true,
+  "workspaces": [
+    "cms"
+  ],
   "engines": {
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "astro dev",
+    "dev": "node scripts/dev-stack.mjs",
+    "dev:stack": "node scripts/dev-stack.mjs",
+    "dev:watch": "concurrently -n web,cms npm:dev:web npm:dev:cms",
+    "ports:free": "kill-port 3000 3001 3002 4321",
+    "db:up": "docker compose -f cms/docker-compose.yml up -d postgres",
+    "dev:web": "astro dev",
+    "dev:cms": "npm run dev --workspace=mycar-cms",
+    "dev:cms:takeover": "npm run dev:takeover --workspace=mycar-cms",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^6.1.9"
+    "astro": "^6.1.9",
+    "marked": "^15.0.12"
+  },
+  "devDependencies": {
+    "@astrojs/node": "^10.0.6",
+    "@types/node": "^22.19.9",
+    "concurrently": "^9.2.0",
+    "dotenv": "^16.6.1",
+    "kill-port": "^2.0.1"
   }
 }

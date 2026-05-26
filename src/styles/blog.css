@@ -1,0 +1,112 @@
+body.mycar-site.blog-page {
+  min-height: 100vh;
+  --gold: var(--blue-sky);
+  --muted: var(--dim);
+  --border: var(--line);
+}
+
+.blog-wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 100px 24px 80px;
+}
+
+.blog-wrap h1 {
+  font-family: var(--display);
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+
+.blog-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 32px;
+}
+
+.blog-prose {
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--white);
+}
+
+.blog-prose :where(h2, h3) {
+  font-family: var(--display);
+  margin: 1.5em 0 0.5em;
+  font-weight: 700;
+}
+
+.blog-prose :where(p) {
+  margin: 0 0 1em;
+}
+
+.blog-prose :where(a) {
+  color: var(--gold);
+}
+
+.blog-prose :where(ul, ol) {
+  margin: 0 0 1em 1.25em;
+}
+
+.blog-list {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+}
+
+.blog-list li {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+}
+
+.blog-list a {
+  font-family: var(--display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+}
+.blog-list a:hover {
+  color: var(--gold);
+}
+
+.blog-list .excerpt {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.blog-nav {
+  margin-bottom: 24px;
+}
+.blog-nav a {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 14px;
+}
+.blog-nav a:hover {
+  text-decoration: underline;
+}
+
+.blog-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+.blog-nav-sep {
+  color: var(--muted);
+  font-size: 13px;
+  user-select: none;
+}
+
+.blog-nav-current {
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+}

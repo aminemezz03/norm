@@ -1,0 +1,47 @@
+---
+import '../styles/mycar-v3.css'
+import MycarFooter from '../components/MycarFooter.astro'
+import MycarNav from '../components/MycarNav.astro'
+
+interface Props {
+  title?: string
+  description?: string
+  lang?: string
+  bodyClass?: string
+}
+
+const {
+  title = 'MyCar — وكالتك على أوتوبيلوت',
+  description = 'MyCar automatise les réservations, vérifie vos clients et sécurise votre flotte.',
+  lang = 'fr',
+  bodyClass = '',
+} = Astro.props
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class:list={['mycar-site', 'lang-fr', bodyClass]}>
+    <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+    <div class="bg-dots" aria-hidden="true"></div>
+    <MycarNav />
+    <slot />
+    <MycarFooter />
+    <script src="/scripts/mycar-v3.js" defer></script>
+  </body>
+</html>
